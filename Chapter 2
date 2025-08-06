@@ -1,0 +1,50 @@
+2.1 Operating-System Services
+User services: program execution, I/O, file-system manipulation, error detection.
+System services: resource allocation, accounting, protection.
+
+2.2 User and OS Interface
+Command-Line Interface (CLI)
+Graphical User Interface (GUI)
+Touch Interfaces (mobile)
+
+2.3 System Calls
+Interface between processes and OS.
+Categories:
+* Process control (create, terminate)
+* File manipulation
+* Device management
+* Information maintenance
+* Communication (pipes, sockets)
+
+2.4 System Services
+High-level APIs wrap system calls for easier access.
+
+2.5 Linkers and Loaders
+Linker: combines object files into a single executable.
+Loader: places program into memory and prepares for execution.
+
+2.6 Why Applications Are OS Specific
+Apps depend on specific system calls and APIs.
+Portability is limited by OS design differences.
+
+2.7 OS Design and Implementation
+Design goals: user-focused vs system-focused.
+Implementation: traditionally in C/assembly.
+
+2.8 OS Structure
+Common designs:
+* Monolithic: all OS services in one large program.
+* Layered: hierarchy of layers.
+* Microkernel: minimal kernel with user-space services.
+* Modules: loadable kernel modules.
+* Hybrid: mix of above (e.g., Windows, macOS).
+
+2.9 Building and Booting an OS
+Boot loader loads the kernel.
+System initializes and starts essential services (daemons).
+
+2.10 OS Debugging
+Debugging tools and log analyzers help track bugs and system crashes.
+
+2.11 Summary
+OS structures vary but must support services, manage resources, and offer robust interfaces.
