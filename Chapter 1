@@ -1,0 +1,60 @@
+1.1 What Operating Systems Do
+Acts as an intermediary between hardware and users.
+Manages hardware resources (CPU, memory, I/O).
+Provides a platform for application programs.
+From a user view: focused on ease of use.
+From a system view: resource manager & control program.
+The kernel is the core always-running part of the OS.
+
+1.2 Computer-System Organization
+A modern computer includes CPUs, device controllers, and shared memory connected via a bus.
+Device drivers interface between hardware and OS.
+Interrupts signal the CPU that an event occurred (e.g., I/O complete).
+
+1.3 Computer-System Architecture
+Single-Processor Systems: one core, now rare.
+Multiprocessor Systems:
+* Symmetric Multiprocessing (SMP): all processors are equal.
+* Multicore: multiple cores on one chip.
+* NUMA: Non-Uniform Memory Access for scalability.
+Clustered Systems: loosely coupled systems used for high availability and parallel processing.
+
+1.4 Operating-System Operations
+Bootstrap program loads OS at startup.
+OS handles interrupts and traps.
+Multiprogramming: keeps CPU busy by switching between jobs.
+Multitasking (Time-Sharing): switches between tasks quickly to serve users.
+Dual-Mode Operation: User mode & Kernel mode to protect OS.
+Timers prevent infinite loops in user programs.
+
+1.5 Resource Management
+OS manages:
+* Processes: creation, scheduling, termination.
+* Memory: allocation and tracking.
+* File Systems: file creation, deletion, access.
+* Storage: secondary/tertiary management.
+* Caching: faster access through memory hierarchy.
+* I/O Systems: unified interface and drivers.
+
+1.6 Security and Protection
+Protection ensures controlled access to resources.
+Security involves defending against external threats.
+Mechanisms include user authentication, access control, and encryption.
+
+1.7 Virtualization
+Abstraction of physical resources.
+Allows running multiple OSes on one physical machine.
+
+1.8 Distributed Systems
+A set of physically separate computers working together.
+Share resources via a network.
+
+1.9 Kernel Data Structures
+Key data structures: lists, trees, hash functions, bitmaps.
+Used to manage processes, memory, and scheduling.
+
+1.10 Computing Environments
+Traditional, Client-Server, Peer-to-Peer, Cloud, and Mobile environments.
+
+1.11 Free and Open-Source OS
+Linux, BSD, and other open-source platforms encourage learning and innovation.
